@@ -7,4 +7,7 @@ function calculateTip(billAmount, tipPercentage) {
     throw new Error("Los parámetros deben ser positivos o cero");
   }
 
+  // Fórmula: (monto * porcentaje) / 100
+  return (billAmount * tipPercentage) / 100;
 }
+
